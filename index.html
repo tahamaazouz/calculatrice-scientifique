@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main>
+
+    <!-- ===== Calculatrice ===== -->
+    <section class="calculatrice" aria-label="Calculatrice">
+
+      <!-- Écran -->
+      <div class="ecran-zone">
+        <p id="operation" class="operation"></p>
+        <p id="ecran" class="ecran">0</p>
+      </div>
+
+      <!-- Clavier (5 colonnes) -->
+      <div class="clavier">
+
+        <!-- Ligne 1 : mode, parenthèses, effacer -->
+        <button class="btn mode" id="bouton-mode" data-action="mode">DEG</button>
+        <button class="btn fonction" data-valeur="(">(</button>
+        <button class="btn fonction" data-valeur=")">)</button>
+        <button class="btn action" data-action="effacer-tout">C</button>
+        <button class="btn action" data-action="effacer-dernier">⌫</button>
+
+        <!-- Ligne 2 : trigonométrie et logarithmes -->
+        <button class="btn fonction" data-valeur="sin(">sin</button>
+        <button class="btn fonction" data-valeur="cos(">cos</button>
+        <button class="btn fonction" data-valeur="tan(">tan</button>
+        <button class="btn fonction" data-valeur="log(">log</button>
+        <button class="btn fonction" data-valeur="ln(">ln</button>
+
+        <!-- Ligne 3 : racine, puissance, constantes, pourcentage -->
+        <button class="btn fonction" data-valeur="√(">√</button>
+        <button class="btn operateur" data-valeur="^">x<sup>y</sup></button>
+        <button class="btn fonction" data-valeur="π">π</button>
+        <button class="btn fonction" data-valeur="e">e</button>
+        <button class="btn action" data-action="pourcent">%</button>
+
+        <!-- Ligne 4 -->
+        <button class="btn chiffre" data-valeur="7">7</button>
+        <button class="btn chiffre" data-valeur="8">8</button>
+        <button class="btn chiffre" data-valeur="9">9</button>
+        <button class="btn operateur" data-valeur="÷">÷</button>
+        <button class="btn operateur" data-valeur="×">×</button>
+
+        <!-- Ligne 5 -->
+        <button class="btn chiffre" data-valeur="4">4</button>
+        <button class="btn chiffre" data-valeur="5">5</button>
+        <button class="btn chiffre" data-valeur="6">6</button>
+        <button class="btn operateur" data-valeur="-">−</button>
+        <button class="btn operateur" data-valeur="+">+</button>
+
+        <!-- Ligne 6 -->
+        <button class="btn chiffre" data-valeur="1">1</button>
+        <button class="btn chiffre" data-valeur="2">2</button>
+        <button class="btn chiffre" data-valeur="3">3</button>
+        <button class="btn chiffre" data-valeur="0">0</button>
+        <button class="btn chiffre" data-valeur=".">.</button>
+
+        <!-- Ligne 7 -->
+        <button class="btn egal" data-action="calculer">=</button>
+
+      </div>
+    </section>
+
+    <!-- ===== Historique ===== -->
+    <aside class="historique" aria-label="Historique">
+      <div class="historique-entete">
+        <h2>Historique</h2>
+        <button id="effacer-historique" class="btn-petit">Effacer</button>
+      </div>
+      <ul id="liste-historique"></ul>
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
